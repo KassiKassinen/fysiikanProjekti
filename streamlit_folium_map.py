@@ -6,8 +6,8 @@ from sijainti import laske_sijaintidata
 from acceleration import suodatettu_kiihtyvyysdata, suodatettu_kiihtyvyys_kuvaaja
 from FourierAskeleet import fourier_askeleet, piirrä_tehospektri
 
-url = "https://raw.githubusercontent.com/alejohanninen/GpsDemo/main/data/Linear%20Acceleration.csv"
-url2 = "https://raw.githubusercontent.com/alejohanninen/GpsDemo/main/data/Location.csv"
+url = "https://raw.githubusercontent.com/KassiKassinen/fysiikanProjekti/refs/heads/main/data/Linear%20Acceleration.csv"
+url2 = "https://raw.githubusercontent.com/KassiKassinen/fysiikanProjekti/refs/heads/main/data/Location.csv"
 
 df = pd.read_csv(url)
 suodatetut_askeleet = suodatettu_kiihtyvyysdata(df)
